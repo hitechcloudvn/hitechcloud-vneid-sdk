@@ -15,10 +15,10 @@ Cảm ơn bạn đã quan tâm đóng góp cho SDK. Tài liệu này mô tả qu
 
 ```
 sdk/
-  nodejs/   TypeScript  (@hitechcloud-vietnam/vneid-sdk)
+  nodejs/   TypeScript  (@hitechcloudvn/vneid-sdk)
   python/   Python 3.8+ (hitechcloud-vneid)
-  php/      PHP 8.0+    (hitechcloud-vietnam/vneid-sdk)
-  go/       Go 1.21+    (github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go)
+  php/      PHP 8.0+    (hitechcloudvn/vneid-sdk)
+  go/       Go 1.21+    (github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go)
   java/     Java 11+    (vn.hitechcloud:vneid-sdk)
 docs/       Tài liệu tiếng Việt
 examples/   Ví dụ cơ bản mỗi ngôn ngữ

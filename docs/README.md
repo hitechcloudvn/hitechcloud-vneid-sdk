@@ -13,7 +13,7 @@ Chào mừng bạn đến với tài liệu của HiTechCloud eKYC — VNeID SDK
 ## Liên kết nhanh
 
 - [Đặc tả OpenAPI](../openapi.json)
-- [Kho GitHub](https://github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk)
+- [Kho GitHub](https://github.com/hitechcloudvn/hitechcloud-vneid-sdk)
 - [Cổng eKYC](https://ekyc-c06.hitechcloud.vn)
 
 ## Hai lớp dịch vụ

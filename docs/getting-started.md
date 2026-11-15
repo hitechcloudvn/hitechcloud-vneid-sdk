@@ -27,10 +27,10 @@ openssl req -new -key partner-client.key -out partner-client.csr \
 
 | Ngôn ngữ | Lệnh |
 |----------|------|
-| Node.js | `npm install @hitechcloud-vietnam/vneid-sdk` |
+| Node.js | `npm install @hitechcloudvn/vneid-sdk` |
 | Python | `pip install hitechcloud-vneid` |
-| PHP | `composer require hitechcloud-vietnam/vneid-sdk` |
-| Go | `go get github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go` |
+| PHP | `composer require hitechcloudvn/vneid-sdk` |
+| Go | `go get github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go` |
 | Java | `vn.hitechcloud:vneid-sdk` (Maven) |
 
 ## 3. Khởi tạo client

@@ -1,3 +1,3 @@
-module github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go
+module github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go
 
 go 1.21

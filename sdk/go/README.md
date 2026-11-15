@@ -5,7 +5,7 @@ Official Go client for the HiTechCloud eKYC — VNeID gateway.
 ## Install
 
 ```bash
-go get github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go
 ```
 
 ## Usage
@@ -15,7 +15,7 @@ package main
 
 import (
     "fmt"
-    vneid "github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go"
+    vneid "github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go"
 )
 
 func main() {

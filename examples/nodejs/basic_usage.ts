@@ -2,7 +2,7 @@
  * Basic usage of the HiTechCloud VNeID SDK (TypeScript).
  * Set VNEID_API_KEY and VNEID_TARGET_CODE in the environment.
  */
-import { VNeIDClient, HiTechCloudVNeIDError, RateLimitError } from "@hitechcloud-vietnam/vneid-sdk";
+import { VNeIDClient, HiTechCloudVNeIDError, RateLimitError } from "@hitechcloudvn/vneid-sdk";
 
 async function main(): Promise<void> {
   const client = new VNeIDClient({

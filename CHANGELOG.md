@@ -34,4 +34,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - MCP server (Node) exposing the main eKYC tools.
 - Vietnamese documentation under `docs/`.
 
-[1.0.0]: https://github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/releases/tag/v1.0.0
+[1.0.0]: https://github.com/hitechcloudvn/hitechcloud-vneid-sdk/releases/tag/v1.0.0

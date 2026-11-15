@@ -5,7 +5,7 @@ Official PHP client for the HiTechCloud eKYC — VNeID gateway (PHP 8.0+, Guzzle
 ## Install
 
 ```bash
-composer require hitechcloud-vietnam/vneid-sdk
+composer require hitechcloudvn/vneid-sdk
 ```
 
 ## Usage

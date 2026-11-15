@@ -5,13 +5,13 @@ Official TypeScript client for the HiTechCloud eKYC — VNeID gateway.
 ## Install
 
 ```bash
-npm install @hitechcloud-vietnam/vneid-sdk
+npm install @hitechcloudvn/vneid-sdk
 ```
 
 ## Usage
 
 ```ts
-import { VNeIDClient } from "@hitechcloud-vietnam/vneid-sdk";
+import { VNeIDClient } from "@hitechcloudvn/vneid-sdk";
 
 const client = new VNeIDClient({
   apiKey: process.env.VNEID_API_KEY!,

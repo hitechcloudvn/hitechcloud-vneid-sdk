@@ -1,5 +1,5 @@
 {
-    "name": "hitechcloud-vietnam/vneid-sdk",
+    "name": "hitechcloudvn/vneid-sdk",
     "description": "Official PHP SDK for the HiTechCloud eKYC — VNeID gateway",
     "type": "library",
     "license": "MIT",

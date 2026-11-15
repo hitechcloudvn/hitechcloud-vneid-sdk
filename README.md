@@ -24,10 +24,10 @@ requests and to verify + parse the JWS payload with the C06 public key.
 
 | Language | Package | Manager |
 |----------|---------|---------|
-| Node.js (TypeScript) | `@hitechcloud-vietnam/vneid-sdk` | npm |
+| Node.js (TypeScript) | `@hitechcloudvn/vneid-sdk` | npm |
 | Python | `hitechcloud-vneid` | PyPI |
-| PHP | `hitechcloud-vietnam/vneid-sdk` | Composer |
-| Go | `github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go` | Go modules |
+| PHP | `hitechcloudvn/vneid-sdk` | Composer |
+| Go | `github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go` | Go modules |
 | Java | `vn.hitechcloud:vneid-sdk` | Maven |
 
 ## Resources & endpoints
@@ -57,11 +57,11 @@ See [`openapi.json`](openapi.json) and [`docs/api-reference.md`](docs/api-refere
 ### Node.js (TypeScript)
 
 ```bash
-npm install @hitechcloud-vietnam/vneid-sdk
+npm install @hitechcloudvn/vneid-sdk
 ```
 
 ```ts
-import { VNeIDClient } from "@hitechcloud-vietnam/vneid-sdk";
+import { VNeIDClient } from "@hitechcloudvn/vneid-sdk";
 
 const client = new VNeIDClient({
   apiKey: process.env.VNEID_API_KEY!,
@@ -95,7 +95,7 @@ user_info = client.signature.verify_jws(tx["userInfo"], c06_public_key_pem)
 ### PHP
 
 ```bash
-composer require hitechcloud-vietnam/vneid-sdk
+composer require hitechcloudvn/vneid-sdk
 ```
 
 ```php
@@ -109,7 +109,7 @@ $tx = $client->dataShare->getTransaction($init['data']['txnId']);
 ### Go
 
 ```bash
-go get github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go
 ```
 
 ```go

@@ -1,5 +1,5 @@
 {
-  "name": "@hitechcloud-vietnam/vneid-sdk",
+  "name": "@hitechcloudvn/vneid-sdk",
   "version": "1.0.0",
   "description": "Official TypeScript/Node.js SDK for the HiTechCloud eKYC — VNeID gateway",
   "main": "dist/index.js",
@@ -16,7 +16,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk.git"
+    "url": "https://github.com/hitechcloudvn/hitechcloud-vneid-sdk.git"
   },
   "dependencies": {
     "axios": "^1.7.0"

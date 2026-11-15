@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	vneid "github.com/hitechcloud-vietnam/hitechcloud-vneid-sdk/go"
+	vneid "github.com/hitechcloudvn/hitechcloud-vneid-sdk/sdk/go"
 )
 
 func getenv(k, fallback string) string {
