@@ -9,6 +9,8 @@ dự án tuân thủ [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased] / [Chưa phát hành]
 
+## [1.0.0] - 2026-11-16
+
 ### Added / Thêm mới
 
 - Initial public release of the multi-language SDK for the HiTechCloud eKYC — VNeID gateway (`https://ekyc-c06.hitechcloud.vn`). / Phát hành công khai đầu tiên của bộ SDK đa ngôn ngữ cho gateway HiTechCloud eKYC — VNeID (`https://ekyc-c06.hitechcloud.vn`).
@@ -27,3 +29,5 @@ dự án tuân thủ [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - OpenAPI 3.0 specification (`openapi.json`). / Đặc tả OpenAPI 3.0 (`openapi.json`).
 - MCP server (Node) exposing the main eKYC tools. / MCP server (Node) cung cấp các công cụ eKYC chính.
 - Bilingual Vietnamese–English documentation under `docs/`. / Tài liệu song ngữ Việt–Anh trong `docs/`.
+
+[1.0.0]: https://github.com/hitechcloudvn/hitechcloud-vneid-sdk/releases/tag/v1.0.0
