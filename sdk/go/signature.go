@@ -32,12 +32,12 @@ func (s Signature) SignEID(requestID, requestTime, licenseID, deviceType, diaChi
 func (Signature) Sign(signingString, privateKeyPEM string) (string, error) {
 	key, err := parseRSAPrivateKey(privateKeyPEM)
 	if err != nil {
-		return "", &SignatureError{Error{Message: err.Error()}}
+		return "", &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	hashed := sha256.Sum256([]byte(signingString))
 	sig, err := rsa.SignPKCS1v15(rand.Reader, key, crypto.SHA256, hashed[:])
 	if err != nil {
-		return "", &SignatureError{Error{Message: err.Error()}}
+		return "", &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	return base64.StdEncoding.EncodeToString(sig), nil
 }
@@ -46,11 +46,11 @@ func (Signature) Sign(signingString, privateKeyPEM string) (string, error) {
 func (Signature) VerifyEIDResponse(signingString, signatureB64, publicKeyPEM string) (bool, error) {
 	pub, err := parseRSAPublicKey(publicKeyPEM)
 	if err != nil {
-		return false, &SignatureError{Error{Message: err.Error()}}
+		return false, &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	sig, err := base64.StdEncoding.DecodeString(signatureB64)
 	if err != nil {
-		return false, &SignatureError{Error{Message: err.Error()}}
+		return false, &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	hashed := sha256.Sum256([]byte(signingString))
 	if err := rsa.VerifyPKCS1v15(pub, crypto.SHA256, hashed[:], sig); err != nil {
@@ -63,34 +63,34 @@ func (Signature) VerifyEIDResponse(signingString, signatureB64, publicKeyPEM str
 func (Signature) VerifyJWS(jwsCompact, publicKeyPEM string) (map[string]interface{}, error) {
 	parts := strings.Split(jwsCompact, ".")
 	if len(parts) != 3 {
-		return nil, &SignatureError{Error{Message: "invalid JWS: expected 3 segments"}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: "invalid JWS: expected 3 segments"}}
 	}
 	pub, err := parseECDSAPublicKey(publicKeyPEM)
 	if err != nil {
-		return nil, &SignatureError{Error{Message: err.Error()}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	signingInput := parts[0] + "." + parts[1]
 	rawSig, err := base64.RawURLEncoding.DecodeString(parts[2])
 	if err != nil {
-		return nil, &SignatureError{Error{Message: err.Error()}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	if len(rawSig)%2 != 0 {
-		return nil, &SignatureError{Error{Message: "invalid ES256 signature length"}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: "invalid ES256 signature length"}}
 	}
 	half := len(rawSig) / 2
 	r := new(big.Int).SetBytes(rawSig[:half])
 	ss := new(big.Int).SetBytes(rawSig[half:])
 	hashed := sha256.Sum256([]byte(signingInput))
 	if !ecdsa.Verify(pub, hashed[:], r, ss) {
-		return nil, &SignatureError{Error{Message: "JWS signature verification failed"}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: "JWS signature verification failed"}}
 	}
 	payload, err := base64.RawURLEncoding.DecodeString(parts[1])
 	if err != nil {
-		return nil, &SignatureError{Error{Message: err.Error()}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	var out map[string]interface{}
 	if err := json.Unmarshal(payload, &out); err != nil {
-		return nil, &SignatureError{Error{Message: err.Error()}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: err.Error()}}
 	}
 	return out, nil
 }
@@ -99,7 +99,7 @@ func (Signature) VerifyJWS(jwsCompact, publicKeyPEM string) (map[string]interfac
 func (Signature) DecodeJWSUnverified(jwsCompact string) (map[string]interface{}, error) {
 	parts := strings.Split(jwsCompact, ".")
 	if len(parts) != 3 {
-		return nil, &SignatureError{Error{Message: "invalid JWS: expected 3 segments"}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: "invalid JWS: expected 3 segments"}}
 	}
 	payload, err := base64.RawURLEncoding.DecodeString(parts[1])
 	if err != nil {

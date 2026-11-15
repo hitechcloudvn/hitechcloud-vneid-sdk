@@ -13,7 +13,7 @@ type VerifyChipOptions struct {
 func (r *EidResource) VerifyChip(idCard, dscert, diaChi string, opts *VerifyChipOptions) (map[string]interface{}, error) {
 	cfg := r.config
 	if cfg.licenseID == "" || cfg.deviceType == "" || cfg.cskPrivateKey == "" {
-		return nil, &SignatureError{Error{Message: "eID verification requires LicenseID, DeviceType and CSKPrivateKey"}}
+		return nil, &SignatureError{HiTechCloudVNeIDError{Message: "eID verification requires LicenseID, DeviceType and CSKPrivateKey"}}
 	}
 	requestID := newRequestID()
 	requestTime := eidRequestTime()

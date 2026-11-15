@@ -88,7 +88,7 @@ func (c *httpClient) request(method, path string, opts requestOptions) (map[stri
 				time.Sleep(time.Duration(retryAfter) * time.Second)
 				continue
 			}
-			return nil, &RateLimitError{Error: Error{StatusCode: 429, Message: "Rate limit exceeded"}, RetryAfter: retryAfter}
+			return nil, &RateLimitError{HiTechCloudVNeIDError: HiTechCloudVNeIDError{StatusCode: 429, Message: "Rate limit exceeded"}, RetryAfter: retryAfter}
 		}
 
 		if resp.StatusCode >= 500 && attempt < c.retries {
